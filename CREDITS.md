@@ -17,4 +17,5 @@ The game was developed with the help of the Claude AI assistant.
 ## Game Creator & Developer
 
 **Sagnik Mridha**
+
 dr.hackersmm006
