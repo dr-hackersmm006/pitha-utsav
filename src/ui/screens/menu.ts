@@ -51,6 +51,7 @@ export function creditsScreen(done: () => void) {
       <li>Engine: Phaser 3 (MIT). Built with TypeScript and Vite.</li>
       <li>Built with the help of the Claude AI assistant.</li>
     </ul>
+    <p><b>Game Creator &amp; Developer:</b> Sagnik Mridha (aka. dr.hackersmm006)</p>
     <div class="actions">${backButton()}</div>`,
     { back: done },
   );
