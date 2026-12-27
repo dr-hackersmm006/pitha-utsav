@@ -45,6 +45,7 @@ export function creditsScreen(done: () => void) {
       <li>Font: Baloo Da 2 by Ek Type, SIL Open Font License 1.1.</li>
       <li>Engine: Phaser 3 (MIT). Built with TypeScript and Vite.</li>
       <li>Built with the help of the Claude AI assistant.</li>
+      <p><b>Game Creator &amp; Developer:</b> Sagnik Mridha (aka. dr.hackersmm006)</p>
     </ul>
     <div class="actions">${back()}</div>`, { back: done });
 }
